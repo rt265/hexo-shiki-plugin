@@ -25,9 +25,11 @@
   /></a>
 </p>
 
-> A code highlight plugin based on shiki, built for hexo. You can go to my [blog](https://blog.refrain.site) for preview.
+（Upstream Infomation）
 
-I fork it JUST FOR MY OWN USE. Please DON'T use this fork in production. Go to [Upstream](https://github.com/nova1751/hexo-shiki-plugin).
+A code highlight plugin based on shiki, built for hexo. You can go to upstream owner's [blog](https://blog.refrain.site) for preview. Mine is [here](https://watermelonabc.top/) (Modified style for my theme)
+
+I fork it JUST FOR MY OWN USE. Please DON'T use this fork in production if you don't trust it. Go for [upstream](https://github.com/nova1751/hexo-shiki-plugin).
 
 This fork use inline SVG icon to replace Font Awesome icon set.
 
@@ -79,7 +81,7 @@ This repository now follows a standard Vite-based TypeScript library layout:
 > - `github-light`
 > - `github-dark`
 
-If you choose a theme other than one of the built-in themes,the plugin will use the `one-dark-pro` codeblock style,and load the specific theme code.You can load more code highlight themes in [Themes](https://github.com/shikijs/shiki/blob/main/docs/themes.md).
+If you choose a theme other than one of the built-in themes,the plugin will use the `one-dark-pro` codeblock style,and load the specific theme code.You can load more code highlight themes in [Themes](https://shiki.style/themes).
 
 There are some other features ported from [hexo-theme-butterfly](https://github.com/jerryc127/hexo-theme-butterfly.git).The available settings are below:
 
@@ -132,6 +134,8 @@ shiki:
 }
 ```
 
+If you migrate from Highlight.js, check [Languages](https://shiki.style/languages) to see if you need modify your markdown documents. In most situation, Shiki should work fine.
+
 ## Building
 
 If you want to build the plugin yourself, you can do it by following the steps below:
@@ -153,7 +157,7 @@ The published package keeps the legacy runtime asset paths while building everyt
 
 You should host `dist/lib/codeblock.js` and `dist/lib/codeblock.css` in some where you can access them.
 
-And import them in your theme:
+And import them in your theme's `_config.yml`:
 
 ```yml
 shiki:
@@ -164,6 +168,6 @@ shiki:
 
 > The default values for `css_cdn` and `js_cdn` are configured to point to the npm registry.
 >
-> Don't know why upstream doesn't mention this in documentation, since the owner has commented that "The `css_cdn` option of the plugin config is exposed" in [issue](https://github.com/nova1751/hexo-shiki-plugin/issues/2#issuecomment-2351444732)
+> Don't know why upstream doesn't mention this in documentation, since the owner has even commented that "The `css_cdn` option of the plugin config is exposed" in [issue](https://github.com/nova1751/hexo-shiki-plugin/issues/2#issuecomment-2351444732)
 
-You can use release version of the official plugin instead of installing from GitHub.
+You can use release version of the official plugin with your new files instead of installing whole package from GitHub.
