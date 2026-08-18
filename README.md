@@ -25,9 +25,13 @@
   /></a>
 </p>
 
-> A code highlight plugin based on shiki,built for hexo.You can go to my [blog](https://blog.refrain.site) for preview.
+> A code highlight plugin based on shiki, built for hexo. You can go to my [blog](https://blog.refrain.site) for preview.
 
 I fork it JUST FOR MY OWN USE. Please DON'T use this fork in production. Go to [Upstream](https://github.com/nova1751/hexo-shiki-plugin).
+
+This fork use inline SVG icon to replace Font Awesome icon set.
+
+> Why I have to import this less-used Font Awesome icon set? Stay inline may optimize the performance.
 
 ## Development
 
@@ -37,15 +41,6 @@ This repository now follows a standard Vite-based TypeScript library layout:
 - `tests/`: Vitest unit tests
 - `vite.config.ts`: Vite library mode build for both the Hexo entry and browser assets
 - `vitest.config.ts`: Vitest configuration
-
-### Scripts
-
-```bash
-pnpm install
-pnpm typecheck
-pnpm test:run
-pnpm build
-```
 
 ## Installation
 
@@ -118,7 +113,7 @@ shiki:
 ```
 
 > [!NOTE]
-> Since shiki support a lot of beautiful themes,you can add your own cutom css files to cusomize your codeblock style,here is an example:
+> Since shiki support a lot of beautiful themes, you can add your own cutom css files to cusomize your codeblock style, here is an example:
 
 ```css
 :root {
@@ -137,7 +132,16 @@ shiki:
 }
 ```
 
-## Build Output
+## Building
+
+If you want to build the plugin yourself, you can do it by following the steps below:
+
+```bash
+pnpm install
+pnpm typecheck
+pnpm test:run
+pnpm build
+```
 
 The published package keeps the legacy runtime asset paths while building everything through Vite:
 
@@ -146,3 +150,20 @@ The published package keeps the legacy runtime asset paths while building everyt
 - `dist/index.d.ts`
 - `dist/lib/codeblock.js`
 - `dist/lib/codeblock.css`
+
+You should host `dist/lib/codeblock.js` and `dist/lib/codeblock.css` in some where you can access them.
+
+And import them in your theme:
+
+```yml
+shiki:
+  # ...
+  css_cdn: "/path/to/codeblock.css"
+  js_cdn: "/path/to/codeblock.js"
+```
+
+> The default values for `css_cdn` and `js_cdn` are configured to point to the npm registry.
+>
+> Don't know why upstream doesn't mention this in documentation, since the owner has commented that "The `css_cdn` option of the plugin config is exposed" in [issue](https://github.com/nova1751/hexo-shiki-plugin/issues/2#issuecomment-2351444732)
+
+You can use release version of the official plugin instead of installing from GitHub.
