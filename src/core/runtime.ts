@@ -1,7 +1,7 @@
 import type { ResolvedShikiPluginConfig } from "./config";
 
 export const PACKAGE_CDN_ROOT =
-  "https://cdn.jsdelivr.net/npm/hexo-shiki-plugin@latest";
+  "https://cdn.jsdelivr.net/gh/rt265/hexo-shiki-plugin@main";
 
 const RAW_TEXT_TAGS = ["script", "style", "textarea", "title"] as const;
 

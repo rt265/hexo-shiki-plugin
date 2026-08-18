@@ -83,8 +83,10 @@ figure.shiki .shiki-tools .expand {
   cursor: pointer;
 }
 
-figure.shiki .shiki-tools .expand::before {
+figure.shiki .shiki-tools .expand svg {
   display: block;
+  width: 1em;
+  height: 1em;
   transform-origin: center;
   -webkit-transition: -webkit-transform 0.3s;
   -moz-transition: -moz-transform 0.3s;
@@ -92,15 +94,7 @@ figure.shiki .shiki-tools .expand::before {
   -ms-transition: -ms-transform 0.3s;
   transition: transform 0.3s;
 }
-
-figure.shiki .shiki-tools .expand.closed {
-  -webkit-transform: none;
-  -moz-transform: none;
-  -o-transform: none;
-  -ms-transform: none;
-  transform: none;
-}
-figure.shiki .shiki-tools .expand.closed::before {
+figure.shiki .shiki-tools .expand.closed svg {
   -webkit-transform: rotate(90deg);
   -moz-transform: rotate(90deg);
   -o-transform: rotate(90deg);
@@ -154,8 +148,10 @@ figure.shiki .shiki-tools .expand ~ .copy-button {
   -ms-transition: color 0.2s;
   transition: color 0.2s;
 }
-figure.shiki .shiki-tools .copy-button::before {
+figure.shiki .shiki-tools .copy-button svg {
   display: block;
+  width: 1em;
+  height: 1em;
 }
 .shiki-tools .copy-button:hover {
   color: #49b1f5;
@@ -245,13 +241,10 @@ figure.shiki .shiki-tools:after {
     opacity: 0.6;
   }
 }
-.code-expand-btn i {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  padding: 0;
+.code-expand-btn svg {
+  display: block;
+  width: 1em;
+  height: 1em;
   color: var(--hlnumber-color);
   line-height: 1;
   -webkit-animation: code-expand-key 1.2s infinite;
@@ -260,8 +253,7 @@ figure.shiki .shiki-tools:after {
   -ms-animation: code-expand-key 1.2s infinite;
   animation: code-expand-key 1.2s infinite;
 }
-figure.shiki .code-expand-btn i::before {
-  display: block;
+figure.shiki .code-expand-btn svg {
   transform-origin: center;
   -webkit-transition: -webkit-transform 0.3s;
   -moz-transition: -moz-transform 0.3s;
@@ -269,33 +261,7 @@ figure.shiki .code-expand-btn i::before {
   -ms-transition: -ms-transform 0.3s;
   transition: transform 0.3s;
 }
-/* Font Awesome 7 uses CSS variables for icon content and dropped some old aliases. */
-figure.shiki .shiki-tools .fa-angle-down {
-  --fa: "\f107";
-}
-figure.shiki .shiki-tools .fa-angle-down::before {
-  content: "\f107";
-}
-figure.shiki .shiki-tools .fa-paste {
-  --fa: "\f0ea";
-}
-figure.shiki .shiki-tools .fa-paste::before {
-  content: "\f0ea";
-}
-figure.shiki .code-expand-btn .fa-angle-double-down {
-  --fa: "\f103";
-}
-figure.shiki .code-expand-btn .fa-angle-double-down::before {
-  content: "\f103";
-}
-figure.shiki .code-expand-btn.expand-done > i {
-  -webkit-transform: none;
-  -moz-transform: none;
-  -o-transform: none;
-  -ms-transform: none;
-  transform: none;
-}
-figure.shiki .code-expand-btn.expand-done > i::before {
+figure.shiki .code-expand-btn.expand-done > svg {
   -webkit-transform: rotate(180deg);
   -moz-transform: rotate(180deg);
   -o-transform: rotate(180deg);

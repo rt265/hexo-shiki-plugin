@@ -7,27 +7,21 @@ describe("codeblock styles", () => {
     "utf8",
   );
 
-  it("keeps generated Font Awesome icons compatible with v7", () => {
-    expect(css).toContain(".fa-angle-double-down");
-    expect(css).toContain('--fa: "\\f103"');
-    expect(css).toContain('content: "\\f103"');
-  });
-
   it("keeps icon button boxes stable when icons rotate", () => {
     expect(css).toMatch(
       /figure\.shiki \.shiki-tools \.expand \{[\s\S]*width: 2\.1em;[\s\S]*display: flex;/,
     );
     expect(css).toMatch(
-      /figure\.shiki \.shiki-tools \.expand\.closed \{[\s\S]*transform: none;/,
+      /figure\.shiki \.shiki-tools \.expand svg \{[\s\S]*transform-origin: center;[\s\S]*transition: transform 0\.3s;/,
     );
     expect(css).toMatch(
-      /figure\.shiki \.shiki-tools \.expand\.closed::before \{[\s\S]*transform: rotate\(90deg\);/,
+      /figure\.shiki \.shiki-tools \.expand\.closed svg \{[\s\S]*transform: rotate\(90deg\);/,
     );
     expect(css).toMatch(
-      /figure\.shiki \.code-expand-btn\.expand-done > i \{[\s\S]*transform: none;/,
+      /\.code-expand-btn svg \{[\s\S]*animation: code-expand-key 1\.2s infinite;/,
     );
     expect(css).toMatch(
-      /figure\.shiki \.code-expand-btn\.expand-done > i::before \{[\s\S]*transform: rotate\(180deg\);/,
+      /figure\.shiki \.code-expand-btn\.expand-done > svg \{[\s\S]*transform: rotate\(180deg\);/,
     );
   });
 
