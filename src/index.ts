@@ -12,6 +12,17 @@ import {
 import { resolveThemeStyle } from "./themes";
 import type { HexoGlobal, HexoPost } from "./types/hexo";
 import type { ResolvedShikiPluginConfig } from "./core/config";
+import {
+  transformerMetaHighlight,
+  transformerNotationDiff,
+  transformerNotationErrorLevel,
+  transformerNotationFocus,
+  transformerNotationWordHighlight,
+  transformerRemoveLineBreak,
+  transformerRemoveNotationEscape,
+  transformerRenderWhitespace,
+  transformerRenderIndentGuides,
+} from "@shikijs/transformers";
 
 type ShikiCodeToHtmlOptions = Parameters<typeof codeToHtml>[1];
 
@@ -30,6 +41,15 @@ async function highlightCode(
 ): Promise<string> {
   const transformers = colorizedBrackets
     ? [
+        transformerMetaHighlight(),
+        transformerNotationDiff(),
+        transformerNotationErrorLevel(),
+        transformerNotationFocus(),
+        transformerNotationWordHighlight(),
+        transformerRemoveLineBreak(),
+        transformerRemoveNotationEscape(),
+        transformerRenderWhitespace(),
+        transformerRenderIndentGuides(),
         transformerColorizedBrackets(
           colorizedBrackets === true ? undefined : colorizedBrackets,
         ),

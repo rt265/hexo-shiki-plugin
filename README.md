@@ -31,7 +31,7 @@ I fork it JUST FOR MY OWN USE. Please DON'T use this fork in production. Go to [
 
 This fork use inline SVG icon to replace Font Awesome icon set.
 
-> Why I have to import this less-used Font Awesome icon set? Stay inline may optimize the performance.
+> Why I have to import Font Awesome icon set? It's too expensive for me because I only use it in here. So I use inline SVG icon to replace it.
 
 ## Development
 
