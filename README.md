@@ -33,7 +33,7 @@ I fork it JUST FOR MY OWN USE. Please DON'T use this fork in production if you d
 
 This fork use inline SVG icon to replace Font Awesome icon set.
 
-> Why I have to import Font Awesome icon set? It's too expensive for me because I only use it in here. So I use inline SVG icon to replace it.
+> Why I have to import Font Awesome icon set? It's too expensive for me because I only use it here. So I use inline SVG icon to replace it.
 
 ## Development
 
@@ -168,6 +168,17 @@ shiki:
 
 > The default values for `css_cdn` and `js_cdn` are configured to point to the npm registry.
 >
-> Don't know why upstream doesn't mention this in documentation, since the owner has even commented that "The `css_cdn` option of the plugin config is exposed" in [issue](https://github.com/nova1751/hexo-shiki-plugin/issues/2#issuecomment-2351444732)
+> Don't know why upstream doesn't mention these options in doc, since the owner has even commented that "The `css_cdn` option of the plugin config is exposed" in [issue](https://github.com/nova1751/hexo-shiki-plugin/issues/2#issuecomment-2351444732)
 
 You can use release version of the official plugin with your new files instead of installing whole package from GitHub.
+
+## LICENSE
+
+This project is licensed under [MIT License](LICENSE).
+
+This project uses SVG icons from:
+
+- [Solar Icons Set](https://www.figma.com/community/file/1166831539721848736/solar-icons-set)，CC BY 4.0，Copyright (c) 480 design
+- [Tabler Icons](https://github.com/tabler/tabler-icons)，MIT License，Copyright (c) 2020-2026 Paweł Kuna
+
+You can check copyright and license statement in [NOTICE](NOTICE).

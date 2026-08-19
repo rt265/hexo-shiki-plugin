@@ -1,0 +1,22 @@
+# Third-Party Notices
+
+This product includes third-party open source software components.
+The copyright ownership of these components belongs to their respective
+authors or copyright holders.
+
+The following open source components are included in this product:
+
+1. Component Name: Solar Icons
+   Version: main
+   Source: https://github.com/saoudi-h/solar-icons
+   License: Creative Commons Attribution 4.0 International License (CC BY 4.0)
+   Copyright: Copyright (c) [480 Design](https://www.figma.com/community/file/1166831539721848736)
+
+2. Component Name: Tabler Icons
+   Version: main
+   Source: https://github.com/tabler/tabler-icons
+   License: MIT License
+   Copyright: Copyright (c) 2020-2026 Paweł Kuna
+
+The full license texts for the above components are provided in the
+corresponding license appendix or license files distributed with this product.
